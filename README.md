@@ -65,6 +65,14 @@ java AplikasiKamus
 
 ## Screenshots
 
+Dark mode:
+
+![Screenshot output (Inggris -> Indonesia)](Screenshots/Screenshot%202026-12-08%20113415.png)
+
+Light mode:
+
+![Screenshot output (Inggris -> Indonesia)](Screenshots/Screenshot%202026-12-08%20113433.png)
+
 Inggris -> Indonesia:
 
 ![Screenshot output (Inggris -> Indonesia)](Screenshots/Screenshot%202026-12-08%20113522.png)
