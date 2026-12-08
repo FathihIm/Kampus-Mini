@@ -1,3 +1,7 @@
+Fathih Imola Satria 202510370110319
+
+Muhammad Rajendra Alfaruq 202510370110314
+
 # Kamus Mini Inggris-Indonesia
 
 Kamus Mini Inggris-Indonesia adalah aplikasi desktop sederhana yang menerapkan HashMap untuk menerjemahkan kosakata, dengan kata input yang ingin diterjemahkan sebagai "key" dan kata terjemahannya sebagai "value" yang akan menjadi output-nya. Tampilan UI-nya bertema dinamis yang terinspirasi dari serial tokusatsu Super Sentai: **Kaizoku Sentai Gokaiger** untuk arah Inggris ke Indonesia dan **Ressha Sentai ToQger** untuk arah Indonesia ke Inggris.
@@ -29,7 +33,7 @@ KamusMini/
 │   ├── DaftarKosakata.java
 │   ├── AplikasiKamus.java
 │   └── TampilanKamus.java
-├── screenshots/
+├── Screenshots/
 └── README.md
 ```
 
