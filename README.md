@@ -67,15 +67,15 @@ java AplikasiKamus
 
 Inggris -> Indonesia:
 
-![Screenshot output (Inggris -> Indonesia)](screenshots/Screenshot 2026-12-08 113522.png)
+![Screenshot output (Inggris -> Indonesia)](Screenshots/Screenshot 2026-12-08 113522.png)
 
 Indonesia -> Inggris:
 
-![Screenshot output (Indonesia -> Inggris)](screenshots/Screenshot 2026-12-08 113450.png)
+![Screenshot output (Indonesia -> Inggris)](Screenshots/Screenshot 2026-12-08 113450.png)
 
 Data tidak ditemukan (exception):
 
-![Screenshot output tidak ditemukan (exception)](screenshots/Screenshot 2026-12-08 113543.png)
+![Screenshot output tidak ditemukan (exception)](Screenshots/Screenshot 2026-12-08 113543.png)
 
 ## Pembuat
 
